@@ -30,4 +30,5 @@ git pull origin master
 - Class Deep Dive
 - Operations and Conditions
 - Loops
+- Inheritance & Polimorphism
 - ...
