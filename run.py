@@ -1,5 +1,7 @@
 a = 100
-print(a)
+b = 256
+c = a*b
+print(c)
 
 message = "Hello World!"
 print(message)
