@@ -1,0 +1,30 @@
+'''
+Functions
+(1) DEFINE & CALL
+(2) Parametr and Argument
+(3) Keyword & default arguments
+(4)scope
+'''
+print("========Define=(param)&=Call=(argument)==========")
+# build in function > print() type()
+# Function = reusable block of code
+# Instead of block {} in JAVA, Python uses indentation!
+
+# Define - build
+
+
+def greet(a):
+    print(f"How are you {a}")
+
+
+def greeting(b):
+    print("greeting is executed")
+    return f"Hi {b}"
+
+
+# Call - execute
+result = greet("Joseph")
+print(result)
+
+result = greeting("Bruce")
+print(result)
