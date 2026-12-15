@@ -47,3 +47,19 @@ print(result3)
 
 result4 = give_greet("Stark")
 print(result4)
+
+
+print("========Scope==========")
+
+b = 100  # 3
+
+# define
+
+
+def calculate(a):
+    c = a+b  # 1
+    print(f"Value of C is: {c}")
+
+
+# call
+calculate(150)
