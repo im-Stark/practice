@@ -1,10 +1,13 @@
 '''OBJECTS
-
+What is Object?
+Iterable Objects and Range
+Dictionary
+Error handling system
 
 '''
 import array  # package/method
 import math
-
+from math import ceil, asin
 print('==========What is Object===============')
 # An object has state and method properties
 # Everything is object in Python
