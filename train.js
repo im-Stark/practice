@@ -1,3 +1,5 @@
+// reja deploy qilindi: http://201.18.218.233:3006/
+
 /*
 TASK F:
 
