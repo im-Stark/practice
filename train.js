@@ -1,3 +1,25 @@
+// TASK K:
+
+// Shunday function yozing, u string qabul qilsin va string ichidagi unli harflar sonini qaytarsin.
+// MASALAN: countVowels("string") return 1;
+
+function countVowels(word) {
+  const letters = ["a", "e", "i", "o", "u"];
+  let count = 0;
+  for (let i = 0; i < letters.length; i++) {
+    for (let a = 0; a < word.length; a++) {
+      if (letters[i] === word[a]) {
+        console.log(word[a]);
+        count++;
+      }
+    }
+  }
+  return count;
+}
+
+const result = countVowels("helelooua");
+console.log(result);
+
 // reja deploy qilindi: http://201.18.218.233:3006/
 
 /*
@@ -9,20 +31,20 @@ true yokida false natija qaytarsin.
 
 MASALAN: findDoublers("hello"); natija true qaytadi. Sababi ikki marotaba takrorlangan 'll' harfi mavjud?*/
 
-function findDoublers(word) {
-  for (let i = 0; i < word.length; i++) {
-    if (word.includes(word[i], i + 1)) {
-      return true;
-    }
-  }
-  return false;
-}
+// function findDoublers(word) {
+//   for (let i = 0; i < word.length; i++) {
+//     if (word.includes(word[i], i + 1)) {
+//       return true;
+//     }
+//   }
+//   return false;
+// }
 
-const result = findDoublers("Helo");
-const result2 = findDoublers("Hello");
+// const result = findDoublers("Helo");
+// const result2 = findDoublers("Hello");
 
-console.log(result);
-console.log(result2);
+// console.log(result);
+// console.log(result2);
 
 // function findDoublers(word) {
 //   let arr = [];
